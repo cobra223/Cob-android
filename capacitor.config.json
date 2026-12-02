@@ -1,0 +1,9 @@
+{
+  "appId": "com.cobra.cob",
+  "appName": "COB",
+  "webDir": "www",
+  "server": {
+    "url": "https://cob-tawny.vercel.app",
+    "androidScheme": "https"
+  }
+}
